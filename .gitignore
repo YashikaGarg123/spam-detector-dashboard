@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+# data - ignore big data file; keep small sample if needed
+data/Cleaned_Data.csv
+# model artifacts if you prefer not to store them in repo
+# spam_model.pkl
+# vectorizer.pkl
+
+# IDE
+.vscode/
